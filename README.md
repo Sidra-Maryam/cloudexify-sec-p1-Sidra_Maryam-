@@ -1,4 +1,4 @@
-# Network Penetration Testing — CloudExify Cybersecurity Internship (Month 1, Project 1)
+# Network Penetration Testing: CloudExify Cybersecurity Internship (Month 1, Project 1)
 
 A hands-on network penetration testing lab performed against a **Metasploitable 2** virtual machine using **Kali Linux**, conducted as part of the CloudExify Cybersecurity Summer Internship 2026.
 
