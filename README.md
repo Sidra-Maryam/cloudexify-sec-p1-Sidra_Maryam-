@@ -4,7 +4,7 @@ A hands-on network penetration testing lab performed against a **Metasploitable 
 
 ## Overview
 
-This project simulates a real-world penetration test in an isolated virtual environment. The goal was to identify open ports, enumerate running services, detect known vulnerabilities, and analyze live network traffic — following the standard penetration testing methodology (Reconnaissance → Scanning → Enumeration → Vulnerability Assessment → Traffic Analysis → Reporting).
+This project simulates a real-world penetration test in an isolated virtual environment. The goal was to identify open ports, enumerate running services, detect known vulnerabilities, and analyze live network traffic, following the standard penetration testing methodology (Reconnaissance → Scanning → Enumeration → Vulnerability Assessment → Traffic Analysis → Reporting).
 
 All testing was performed on an isolated VirtualBox internal network with no connection to the internet or any production system.
 
@@ -33,7 +33,7 @@ Full details, severity ratings, and remediation recommendations are documented i
 
 | File | Description |
 |---|---|
-| `penetration_test_report.pdf` | Full penetration test report — methodology, findings, and recommendations |
+| `penetration_test_report.pdf` | Full penetration test report, methodology, findings, and recommendations |
 | `nmap_output.txt` | Raw nmap scan output (open ports and services) |
 | `wireshark_captures.pcapng` | Packet capture of live traffic during scanning |
 | `Screenshots_of_lab.pdf` | Screenshots of VM setup, scans, and packet captures |
